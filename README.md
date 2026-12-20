@@ -1,1 +1,1 @@
-# Id13
+sudo truncate -s 100G /mnt/ps4/home/games.img && sudo mkfs.ext4 /mnt/ps4/home/games.img && sudo mkdir -p /home/kali/Games && sudo mount -o loop /mnt/ps4/home/games.img /home/kali/Games && sudo chown -R kali:kali /home/kali/Games && echo '/dev/mapper/ps4hdd /mnt/ps4 ufs ufstype=ufs2,rw 0 0' | sudo tee -a /etc/fstab && echo '/mnt/ps4/home/games.img /home/kali/Games ext4 loop 0 0' | sudo tee -a /etc/fstab && df -h /home/kali/Games
